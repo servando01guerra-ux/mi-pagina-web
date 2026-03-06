@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Artistas Top</title>
+    <style>
+        /* Estilos Generales */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1a1a2e, #16213e);
+            color: #ffffff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        /* Contenedor Principal */
+        .container {
+            background-color: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+            width: 100%;
+            max-width: 400px;
+            text-align: center;
+        }
+
+        h1 {
+            margin-bottom: 1.5rem;
+            font-size: 1.8rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            border-bottom: 2px solid #e94560;
+            display: inline-block;
+            padding-bottom: 10px;
+        }
+
+        /* Estilos de la Lista */
+        ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        li {
+            margin-bottom: 1rem;
+        }
+
+        /* Estilos de los Botones/Enlaces */
+        .artist-link {
+            display: block;
+            text-decoration: none;
+            color: #ffffff;
+            background-color: #0f3460;
+            padding: 15px 20px;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            border: 1px solid transparent;
+        }
+
+        .artist-link:hover {
+            background-color: #e94560;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(233, 69, 96, 0.4);
+            letter-spacing: 1px;
+        }
+
+        /* Icono simple de flecha */
+        .artist-link::after {
+            content: '→';
+            float: right;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Mis Artistas</h1>
+        <ul>
+            <li>
+                <!-- Drake: Sitio oficial de su marca/proyectos -->
+                <a href="https://drakerelated.com" class="artist-link" target="_blank" rel="noopener noreferrer">
+                    Drake
+                </a>
+            </li>
+            <li>
+                <!-- Cartel de Santa: Canal oficial de YouTube (su sitio web suele variar) -->
+                <a href="https://www.youtube.com/user/elcarteldesantatv" class="artist-link" target="_blank" rel="noopener noreferrer">
+                    Cartel de Santa
+                </a>
+            </li>
+            <li>
+                <!-- Travis Scott: Sitio oficial -->
+                <a href="https://www.travisscott.com" class="artist-link" target="_blank" rel="noopener noreferrer">
+                    Travis Scott
+                </a>
+            </li>
+            <li>
+                <!-- Kanye West: Sitio oficial de Yeezy -->
+                <a href="https://yeezy.com" class="artist-link" target="_blank" rel="noopener noreferrer">
+                    Kanye West
+                </a>
+            </li>
+            <li>
+                <!-- Peso Pluma: Sitio oficial -->
+                <a href="https://www.pesopluma.com" class="artist-link" target="_blank" rel="noopener noreferrer">
+                    Peso Pluma
+                </a>
+            </li>
+        </ul>
+    </div>
+
+</body>
+</html>

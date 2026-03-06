@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <!-- Meta etiqueta para diseño responsive -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Meta etiquetas de información -->
+    <meta name="description" content="Perfil profesional de Mario Servando Guerra, Técnico Médico en Radiología.">
+    <meta name="author" content="Mario Servando Guerra">
+    
+    <title>Perfil - Mario Servando Guerra</title>
+    
+    <style>
+        /* Variables para facilitar cambios de color */
+        :root {
+            --primary-color: #2c3e50;
+            --accent-color: #3498db;
+            --bg-color: #f4f4f9;
+            --text-color: #333;
+            --card-bg: #ffffff;
+        }
+
+        /* Estilos Generales */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* Tarjeta Principal */
+        .profile-card {
+            background-color: var(--card-bg);
+            width: 90%;
+            max-width: 400px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            overflow: hidden;
+            text-align: center;
+            margin: 20px;
+            transition: transform 0.3s ease;
+        }
+
+        .profile-card:hover {
+            transform: translateY(-5px);
+        }
+
+        /* Encabezado con Foto */
+        .profile-header {
+            background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
+            padding: 40px 20px;
+            color: white;
+        }
+
+        .profile-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 5px solid rgba(255, 255, 255, 0.5);
+            object-fit: cover;
+            margin-bottom: 10px;
+            background-color: #ddd;
+        }
+
+        .profile-name {
+            margin: 10px 0 5px;
+            font-size: 1.8rem;
+        }
+
+        .profile-role {
+            margin: 0;
+            font-size: 0.9rem;
+            opacity: 0.9;
+            font-weight: normal;
+            letter-spacing: 1px;
+        }
+
+        /* Cuerpo de la tarjeta */
+        .profile-body {
+            padding: 30px;
+        }
+
+        .description {
+            line-height: 1.6;
+            margin-bottom: 25px;
+            color: #555;
+        }
+
+        /* Lista de Habilidades */
+        .skills-title {
+            color: var(--primary-color);
+            font-size: 1.1rem;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            font-weight: bold;
+        }
+
+        .skills-list {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 10px;
+            margin-bottom: 30px;
+        }
+
+        .skill-tag {
+            background-color: #eef2f7;
+            color: var(--primary-color);
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+
+        /* Botones de Redes Sociales */
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .social-btn {
+            text-decoration: none;
+            color: white;
+            background-color: var(--primary-color);
+            padding: 12px 25px;
+            border-radius: 8px;
+            transition: background 0.3s;
+            font-weight: bold;
+        }
+
+        .social-btn:hover {
+            background-color: var(--accent-color);
+        }
+
+        /* Diseño Responsive Básico (Media Query) */
+        @media (max-width: 480px) {
+            .profile-card {
+                width: 100%;
+                margin: 0;
+                border-radius: 0;
+                min-height: 100vh; /* Ocupa toda la altura en móviles */
+                box-shadow: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="profile-card">
+        <div class="profile-header">
+            <!-- Imagen: Puedes cambiar la URL por una foto tuya local -->
+            <img src="https://via.placeholder.com/150" alt="Foto de Perfil" class="profile-img">
+            
+            <!-- Título Principal -->
+            <h1 class="profile-name">Mario Servando Guerra</h1>
+            <h2 class="profile-role">Técnico Médico en Radiología</h2>
+        </div>
+
+        <div class="profile-body">
+            <!-- Descripción -->
+            <p class="description">
+                Soy egresado de la Escuela y Preparatoria Técnica Médica en Radiología y me gusta aprender sobre la tecnología.
+            </p>
+
+            <!-- Lista de Habilidades -->
+            <div class="skills-section">
+                <div class="skills-title">Mis Habilidades</div>
+                <ul class="skills-list">
+                    <li class="skill-tag">Dominio de Imagenología Diagnóstica</li>
+                    <li class="skill-tag">Trabajo en Equipo</li>
+                    <li class="skill-tag">Resolución de Conflictos</li>
+                    <li class="skill-tag">Creatividad</li>
+                    <li class="skill-tag">Coordinación Física</li>
+                </ul>
+            </div>
+
+            <!-- Enlaces a Redes -->
+            <div class="social-links">
+                <a href="https://www.facebook.com/share/1KFwZcAM6b/" target="_blank" class="social-btn">Facebook</a>
+                <a href="https://www.instagram.com/servandoguerraf" target="_blank" class="social-btn">Instagram</a>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
